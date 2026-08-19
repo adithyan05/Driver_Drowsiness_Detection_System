@@ -1,0 +1,9 @@
+﻿node_modules/
+driver-ui/node_modules/
+driver-ui/dist/
+driverbackend/venv/
+driverbackend/.idea/
+driverbackend/__pycache__/
+driverbackend/*.log
+.idea/
+.git/
