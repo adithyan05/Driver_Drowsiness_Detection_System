@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 driver-ui/node_modules/
 driver-ui/dist/
 driverbackend/venv/
@@ -6,4 +6,10 @@ driverbackend/.idea/
 driverbackend/__pycache__/
 driverbackend/*.log
 .idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+README.zip
 .git/

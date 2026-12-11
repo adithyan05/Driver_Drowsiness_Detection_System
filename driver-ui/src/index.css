@@ -1,0 +1,4 @@
+﻿html, body, #root { min-height: 100%; }
+body { min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+
